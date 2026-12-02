@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Tue, 03 Nov 2026 07:00:00 +0100</lastBuildDate>
+			<lastBuildDate>Wed, 02 Dec 2026 10:00:00 +0100</lastBuildDate>
 		
 			<atom:link href="https://nathan.swiss/posts/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Dominium Design System: One Visual Language for All My Apps</title>
+				<link>https://nathan.swiss/posts/dominium-design-system/</link>
+				<pubDate>Wed, 02 Dec 2026 10:00:00 +0100</pubDate>
+				<guid>https://nathan.swiss/posts/dominium-design-system/</guid>
+				<description>&lt;p&gt;I build small apps for myself, and for years each of them looked a little different. Different greys, different spacing, different ideas about what a button should look like. I fixed that. The &lt;strong&gt;Dominium design system&lt;/strong&gt; is now set up and public: &lt;a href=&#34;https://github.com/nthnbch/dominium_design-system&#34;&gt;github.com/nthnbch/dominium_design-system&lt;/a&gt;. The code is MIT, the fonts are under the SIL Open Font License.&lt;/p&gt;&#xA;&lt;h2 id=&#34;why-i-did-it&#34;&gt;Why I did it&lt;/h2&gt;&#xA;&lt;p&gt;I wanted to unify all my personal apps under one visual language. Not for a client, not for a brand, just so that opening any of my tools feels like opening the same place.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>FossRec 3.2: Lock, Split, Widgets and Still No Internet</title>
 				<link>https://nathan.swiss/posts/fossrec-3-2/</link>
