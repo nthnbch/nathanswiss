@@ -16,8 +16,9 @@ As a QA person, I also like the discipline. A design system is a set of rules yo
 ## Where it is used
 
 - **Dominium**, my personal "ERP", a personal operating system for my life.
-- **Kalendar**, my calendar app.
-- **FossRec**, my recorder app.
+- **[Kalendar](https://github.com/nthnbch/kalendar)**, my calendar app.
+- **[FossRec](https://github.com/nthnbch/FossRec)**, my recorder app.
+- **[FFTabClose](https://github.com/nthnbch/FFTabClose)**, my Firefox extension that closes idle tabs like Arc Browser. Its popup was just redone with the system (v5.5): black and white, a blackletter title, Inter text, golden-ratio spacing and automatic dark mode, with the fonts bundled so it still makes no network request.
 - **The Hugo Fraktur theme**, which powers this very site. It was just released as [v1.3.0](https://github.com/nthnbch/hugo-fraktur-theme) following the design system, so what you are reading right now is wearing it.
 
 ## What it is
@@ -74,3 +75,7 @@ I find it simple, clean, original and readable. Simple because there are only el
 It is not a system for everyone. A team that needs brand colors or a rich palette would find it too strict. For my own apps, strictness is the feature.
 
 If you want to try it, open `preview/index.html` in the repository to see the palette, type, radii and spacing on one page. Then import `tokens/tokens.css` and use the `--d-*` variables. Android Compose files are included too. Feedback is welcome.
+
+---
+
+Repos: [FossRec](https://github.com/nthnbch/FossRec) · [Kalendar](https://github.com/nthnbch/kalendar) · [FFTabClose](https://github.com/nthnbch/FFTabClose) · [hugo-fraktur-theme](https://github.com/nthnbch/hugo-fraktur-theme)
