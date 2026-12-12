@@ -1,0 +1,53 @@
+name: Publish scheduled posts
+
+# Each morning: if a post is dated today, rebuild public/ and trigger the FTP deploy.
+# Otherwise it stops after a few seconds.
+on:
+  schedule:
+    - cron: "30 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: true
+
+      - name: Any post dated today?
+        id: due
+        run: |
+          today=$(TZ=Europe/Zurich date +%F)
+          if grep -l "^date: *\"\?$today" content/posts/*.md; then
+            echo "due=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "Nothing to publish on $today"
+          fi
+
+      - name: Build with Hugo
+        if: steps.due.outputs.due == 'true'
+        run: |
+          curl -sSL -o /tmp/hugo.tgz https://github.com/gohugoio/hugo/releases/download/v0.162.0/hugo_extended_0.162.0_linux-amd64.tar.gz
+          tar -xzf /tmp/hugo.tgz -C /tmp hugo
+          /tmp/hugo --minify
+
+      - name: Commit public/ and trigger deploy
+        if: steps.due.outputs.due == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add public
+          if git diff --cached --quiet; then
+            echo "public/ unchanged"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: publish scheduled posts"
+          git push
+          gh workflow run main.yml --ref master
