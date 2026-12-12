@@ -26,6 +26,8 @@ What really helped me was YouTube, but not just any YouTube. There is a lot of "
 
 The good ones have a few things in common. They talk about proportions, light, and how a room is used during the day. They show mistakes and before-and-afters. They work with normal budgets and normal apartments, rentals included. And they rarely push a specific product. When a channel starts to feel like a catalog, move on.
 
+For me, that channel is **Vinceeh**. Those videos are the ones that made things click: less "look at this beautiful room", more "here is why it works". If you speak French and you feel as lost as I was, start there.
+
 After a few weeks of that, something changes. You start to notice things in your own home. The rug is too small for the sofa. The ceiling light flattens everything. The TV is the only thing your eye meets when you walk in. You still do not have the gift, but you start to have the vocabulary, and that is already a lot.
 
 ## Start from how you live
