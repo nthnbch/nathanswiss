@@ -11,6 +11,22 @@ pygmentsUseClasses = true
 # Disable taxonomies (tags, categories) completely
 disableKinds = ["taxonomy", "term"]
 
+# llms.txt / llms-full.txt: plain-text site summaries for LLMs and AI agents
+[outputFormats]
+  [outputFormats.llms]
+    mediaType = "text/plain"
+    baseName = "llms"
+    isPlainText = true
+    notAlternative = true
+  [outputFormats.llmsfull]
+    mediaType = "text/plain"
+    baseName = "llms-full"
+    isPlainText = true
+    notAlternative = true
+
+[outputs]
+  home = ["HTML", "RSS", "llms", "llmsfull"]
+
 [module]
   [module.hugoVersion]
     extended = true

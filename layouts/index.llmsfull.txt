@@ -1,0 +1,33 @@
+# {{ site.Title }}
+
+> {{ site.Params.description }}
+
+Source: {{ site.BaseURL }}
+Author: Nathan Buache, Senior Test Manager, Lausanne, Switzerland
+
+{{ with site.GetPage "/pages/info" -}}
+---
+
+# About ({{ .Permalink }})
+
+{{ .RawContent | strings.TrimSpace }}
+{{ end }}
+{{ with site.GetPage "/pages/projects" -}}
+---
+
+# Side projects ({{ .Permalink }})
+
+{{ .RawContent | strings.TrimSpace }}
+{{ end }}
+{{ range where site.RegularPages "Section" "posts" -}}
+---
+
+# {{ .Title }}
+
+URL: {{ .Permalink }}
+Published: {{ .Date.Format "2006-01-02" }}
+Description: {{ .Description }}
+
+{{ .RawContent | strings.TrimSpace }}
+
+{{ end -}}

@@ -4,5 +4,9 @@
 User-agent: *
 Allow: /
 
+# Plain-text summaries for LLMs and AI agents
+# https://nathan.swiss/llms.txt
+# https://nathan.swiss/llms-full.txt
+
 # Sitemap reference
 Sitemap: https://nathan.swiss/sitemap.xml

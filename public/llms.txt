@@ -1,0 +1,40 @@
+# Nathan Buache
+
+> Nathan Buache — Senior Test Manager and QA Specialist based in Lausanne, Switzerland. Blog, projects, and insights on quality assurance and software testing.
+
+Personal website of Nathan Buache, Senior Test Manager and QA specialist based in Lausanne, Switzerland. Articles are written in English. The full text of every article is available at https://nathan.swiss/llms-full.txt.
+
+## About
+
+- [About Nathan Buache](https://nathan.swiss/info/): Nathan Buache is a Test Manager based in Lausanne with over a decade of QA experience. Learn about his professional journey and approach to quality assurance.
+- [Side projects](https://nathan.swiss/projects/): Open-source side projects by Nathan Buache: the Hugo Fraktur theme, the Dominium design system, the FossRec Android audio recorder, Zenlink, FFTabClose, Quote of the Day and dotlife.
+- [GitHub](https://github.com/nthnbch): open-source projects
+- [LinkedIn](https://www.linkedin.com/in/nathanbuache/): professional profile
+
+## Blog
+
+- [DJ Mehdi: Made in France, the Documentary I Watched Twice](https://nathan.swiss/posts/dj-mehdi-made-in-france/) (2026-12-12): Arte's six-part series on DJ Mehdi, directed by his childhood friend Thibaut de Longeville, released for the anniversary of his death. I watched it a second time, and it is even better: intimate, beautifully made, and honest.
+- [QA and test automation in the age of AI](https://nathan.swiss/posts/qa-in-the-age-of-ai/) (2026-12-07): AI is everywhere and the QA and test automation jobs have already changed. A practical guide to keeping up: better acceptance criteria, better test documentation, faster Playwright, easier migrations, and automation during the sprint instead of after release.
+- [Dominium Design System: One Visual Language for All My Apps](https://nathan.swiss/posts/dominium-design-system/) (2026-12-02): Why I built the Dominium design system, what it contains (black and white, golden ratio, blackletter title) and where it is used, from my personal apps to this very site.
+- [FossRec 3.2: Lock, Split, Widgets and Still No Internet](https://nathan.swiss/posts/fossrec-3-2/) (2026-11-03): FossRec 3.2 adds an optional fingerprint lock, automatic splitting of long recordings, home-screen widgets, theme and language choice, and metadata scrubbing.
+- [FIFA World Cup: The Show Must Go On](https://nathan.swiss/posts/fwc/) (2026-07-09): A personal take on how the FIFA World Cup slowly became less about football and more about money, politics and spectacle.
+- [FossRec: A New Little Project](https://nathan.swiss/posts/fossrec/) (2026-04-30): A minimal, private Android audio recorder that minds its own business.
+- [How to Export Your Tabs from Arc Browser and Import Them into Zen Browser (Step-by-Step Guide)](https://nathan.swiss/posts/arc-to-zen-export/) (2026-02-12): The complete guide to transfer your tabs, bookmarks, and data from Arc Browser to Zen Browser using arc-export. Move from Arc to Zen in minutes.
+- [Fraktur: Beyond Misconceptions, Into Elegance](https://nathan.swiss/posts/fraktur/) (2025-10-02): A short history of the Fraktur typeface
+- [New Design, New Font, I Did It Again](https://nathan.swiss/posts/new-design/) (2025-10-02): Complete redesign of nathan.swiss with Fraktur typography, Material Design 3, and a brand new Hugo theme now available for everyone.
+- [Rethinking Web Browsing in 2025: Beyond Traditional Browsers](https://nathan.swiss/posts/zen-folders/) (2025-08-12): How AI, vertical tabs, and new interfaces are changing the way we browse the web in 2025, and why more people are seeking alternatives to traditional browsers.
+- [Changing, Even When It’s Cool](https://nathan.swiss/posts/change/) (2025-04-02): Leaving a great job for another one that’s just as exciting, but completely different.
+- [Why I'm Leaving Arc: The Browser That Redefined My Web Experience (But Might Be Losing Its Way)](https://nathan.swiss/posts/zen/) (2025-01-06): Discover why I'm switching from Arc to Zen Browser.
+- [How Finding My Family's Coat of Arms Connected Me With My Roots](https://nathan.swiss/posts/herald/) (2024-12-12): A personal journey of discovery through family heraldry, from ancient archives to a tattoo that tells my family's story.
+- [GTD: My Life became a todo list](https://nathan.swiss/posts/gtd/) (2024-11-09): A personal journey into Getting Things Done (GTD) methodology and how it transforms chaos into less chaos.
+- [QoQa Beta, The Core of the QoQa Community](https://nathan.swiss/posts/qoqabeta/) (2024-09-29): 800+ hardcore fans-beta-testers of QoQa testing our apps. for real.
+- [Back to school](https://nathan.swiss/posts/etml/) (2024-06-26): My experience of returning to my former school to share experience to current students based on my own career path
+- [The Importance of a Personal Website and my Struggle to Find the Right One](https://nathan.swiss/posts/swiss/) (2024-06-08): Why it took me 15 years to obtain my (hopefully) last personal website
+- [DGR: An Experience](https://nathan.swiss/posts/dgr/) (2024-05-20): Join me for my sixth Gentleman's Ride
+- [Why I ditched Chrome, And why you should too.](https://nathan.swiss/posts/arc/) (2024-02-06): Discover why I switched from Chrome to Arc Browser.
+- [From Curiosity to Quality](https://nathan.swiss/posts/qa/) (2023-12-18): From Curiosity to Quality, how I became a software tester
+
+## Optional
+
+- [RSS feed](https://nathan.swiss/posts/index.xml)
+- [Sitemap](https://nathan.swiss/sitemap.xml)

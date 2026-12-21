@@ -1,7 +1,7 @@
 ---
 title: 'sideprojects.'
 url: "/projects/"
-description: Portfolio of Nathan Buache's projects including QoQa Beta, Zenlink, and various web experiments. Explore current and past work.
+description: "Open-source side projects by Nathan Buache: the Hugo Fraktur theme, the Dominium design system, the FossRec Android audio recorder, Zenlink, FFTabClose, Quote of the Day and dotlife."
 ---
 
 

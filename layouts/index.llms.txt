@@ -1,0 +1,22 @@
+# {{ site.Title }}
+
+> {{ site.Params.description }}
+
+Personal website of Nathan Buache, Senior Test Manager and QA specialist based in Lausanne, Switzerland. Articles are written in English. The full text of every article is available at {{ "llms-full.txt" | absURL }}.
+
+## About
+
+- [About Nathan Buache]({{ "info/" | absURL }}): {{ with site.GetPage "/pages/info" }}{{ .Description }}{{ end }}
+- [Side projects]({{ "projects/" | absURL }}): {{ with site.GetPage "/pages/projects" }}{{ .Description }}{{ end }}
+- [GitHub](https://github.com/nthnbch): open-source projects
+- [LinkedIn](https://www.linkedin.com/in/nathanbuache/): professional profile
+
+## Blog
+
+{{ range where site.RegularPages "Section" "posts" -}}
+- [{{ .Title }}]({{ .Permalink }}) ({{ .Date.Format "2006-01-02" }}): {{ .Description | default (.Summary | plainify | truncate 160) }}
+{{ end }}
+## Optional
+
+- [RSS feed]({{ "posts/index.xml" | absURL }})
+- [Sitemap]({{ "sitemap.xml" | absURL }})
