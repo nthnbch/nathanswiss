@@ -6,7 +6,9 @@
   <meta http-equiv="x-ua-compatible" content="ie=edge">
   <title>{{ block "title" . }}{{ if .IsHome }}{{ .Site.Title }} — {{ .Site.Params.homePageSubtitle | default "Nathan Buache" }}{{ else }}{{ .Title }} — {{ .Site.Title }}{{ end }}{{ end }}</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  {{- if ne .Kind "404" }}
   <link rel="canonical" href="{{ .Permalink }}" />
+  {{- end }}
   <script>
     (function() {
       var saved = localStorage.getItem('theme');
@@ -27,7 +29,7 @@
     <meta name="description" content="Nathan Buache — Test Manager and QA Specialist in Lausanne, Switzerland."/>
   {{ end }}
   <meta name="author" content="Nathan Buache"/>
-  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"/>
+  <meta name="robots" content="{{ if eq .Kind "404" }}noindex, follow{{ else }}index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1{{ end }}"/>
   {{- with .OutputFormats.Get "rss" }}
   <link rel="alternate" type="application/rss+xml" title="{{ site.Title }}" href="{{ .Permalink }}">
   {{- else }}

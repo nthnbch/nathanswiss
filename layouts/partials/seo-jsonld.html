@@ -108,7 +108,7 @@
 {{- end -}}
 
 {{- /* Breadcrumbs: Home > Blog > Post, or Home > Page */ -}}
-{{- if not .IsHome -}}
+{{- if and (not .IsHome) (ne .Kind "404") -}}
   {{- $items := slice (dict "@type" "ListItem" "position" 1 "name" "Home" "item" $base) -}}
   {{- if eq .Section "posts" -}}
     {{- $items = $items | append (dict "@type" "ListItem" "position" 2 "name" "Blog" "item" (printf "%sposts/" $base)) -}}
