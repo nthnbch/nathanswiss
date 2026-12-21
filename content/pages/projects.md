@@ -12,10 +12,10 @@ A clean, modern Hugo theme featuring Fraktur typography and Material Design 3 pr
 
 ---
 
-## Torii
-A minimal macOS menu bar app that connects your Mac to the Tor network with one click. System-wide SOCKS proxy, live status, exit country picker, bandwidth monitor.
+## Dominium Design System
+One visual language for all my apps: black and white, a blackletter title, Inter text, golden-ratio spacing and automatic dark mode. Powers this site, Kalendar, FossRec and FFTabClose. MIT licensed.
 
-*GitHub:* [nthnbch/torii](https://github.com/nthnbch/torii)
+*GitHub:* [nthnbch/dominium_design-system](https://github.com/nthnbch/dominium_design-system)
 
 ---
 

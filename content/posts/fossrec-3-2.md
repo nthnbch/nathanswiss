@@ -5,7 +5,7 @@ description: "FossRec 3.2 adds an optional fingerprint lock, automatic splitting
 draft: false
 ---
 
-A few months ago I introduced [FossRec](/posts/fossrec-torii/), my minimal Android audio recorder that minds its own business. Version 3.2 is out, and it's the biggest update so far. The rule stayed the same: **no internet permission, no account, no cloud, no tracking.** Everything below happens on your phone and nowhere else.
+A few months ago I introduced [FossRec](/posts/fossrec/), my minimal Android audio recorder that minds its own business. Version 3.2 is out, and it's the biggest update so far. The rule stayed the same: **no internet permission, no account, no cloud, no tracking.** Everything below happens on your phone and nowhere else.
 
 ## Split Long Recordings Automatically
 
