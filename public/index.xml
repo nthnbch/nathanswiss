@@ -37,12 +37,8 @@
 I built the QA department at QoQa.ch from scratch, shaping processes and mindset.&lt;/p&gt;
 &lt;p&gt;Testing is about curiosity, common sense, and collaboration. Most of what I know, I learned hands-on, working with devs and stakeholders having quality in mind.&lt;/p&gt;
 &lt;p&gt;Outside work, I read compulsively, ride my bike, enjoy good food, hazy beers, and great conversations. Whatever I do, I aim to make things a little better every day.&lt;/p&gt;</description></item><item><title>sideprojects.</title><link>https://nathan.swiss/projects/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://nathan.swiss/projects/</guid><description>&lt;h2 id="hugo-fraktur-theme"&gt;Hugo Fraktur Theme&lt;/h2&gt;
-&lt;p&gt;A clean, modern Hugo theme featuring Fraktur typography and Material Design 3 principles. Open source and available for anyone to use.&lt;/p&gt;
+&lt;p&gt;A clean, minimalist Hugo theme with Fraktur titles and Inter text, built on the Dominium design system: black and white, sticky menu, automatic dark mode. Open source and available for anyone to use.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;GitHub:&lt;/em&gt; &lt;a href="https://github.com/nthnbch/hugo-fraktur-theme"&gt;nthnbch/hugo-fraktur-theme&lt;/a&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h2 id="dominium-design-system"&gt;Dominium Design System&lt;/h2&gt;
-&lt;p&gt;One visual language for all my apps: black and white, a blackletter title, Inter text, golden-ratio spacing and automatic dark mode. Powers this site, Kalendar, FossRec and FFTabClose. MIT licensed.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;GitHub:&lt;/em&gt; &lt;a href="https://github.com/nthnbch/dominium_design-system"&gt;nthnbch/dominium_design-system&lt;/a&gt;&lt;/p&gt;
-&lt;hr&gt;
-&lt;h2 id="fossrec"&gt;FossRec&lt;/h2&gt;
-&lt;p&gt;A minimal, private Android audio recorder. No internet, no accounts, no tracking. Records audio and saves it locally on device.&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;One visual language for all my apps: black and white, a blackletter title, Inter text, golden-ratio spacing and automatic dark mode. Powers this site, Kalendar, FossRec and FFTabClose. MIT licensed.&lt;/p&gt;</description></item></channel></rss>

@@ -6,7 +6,7 @@ description: "Open-source side projects by Nathan Buache: the Hugo Fraktur theme
 
 
 ## Hugo Fraktur Theme
-A clean, modern Hugo theme featuring Fraktur typography and Material Design 3 principles. Open source and available for anyone to use.
+A clean, minimalist Hugo theme with Fraktur titles and Inter text, built on the Dominium design system: black and white, sticky menu, automatic dark mode. Open source and available for anyone to use.
 
 *GitHub:* [nthnbch/hugo-fraktur-theme](https://github.com/nthnbch/hugo-fraktur-theme)
 
