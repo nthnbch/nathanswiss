@@ -1,15 +1,22 @@
 name: Publish scheduled posts
 
-# Each morning: if a post is dated today, rebuild public/ and trigger the FTP deploy.
-# Otherwise it stops after a few seconds.
+# Several times a day: if a post's date has passed and it is missing from public/,
+# rebuild public/ and trigger the FTP deploy. Otherwise it stops after a few seconds.
+# GitHub often starts scheduled runs hours late, so a late run catches up on missed posts.
 on:
   schedule:
-    - cron: "30 6 * * *"
+    # UTC: just after 07:00 in Switzerland (summer, then winter), then a midday retry
+    - cron: "10 5 * * *"
+    - cron: "10 6 * * *"
+    - cron: "30 10 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
   actions: write
+
+concurrency:
+  group: scheduled-publish
 
 jobs:
   publish:
@@ -17,17 +24,27 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: master
           submodules: true
 
-      - name: Any post dated today?
+      - name: Any post due but not published?
         id: due
         run: |
-          today=$(TZ=Europe/Zurich date +%F)
-          if grep -l "^date: *\"\?$today" content/posts/*.md; then
-            echo "due=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "Nothing to publish on $today"
-          fi
+          now=$(date +%s)
+          due=false
+          for f in content/posts/*.md; do
+            slug=$(basename "$f" .md)
+            [ "$slug" = "_index" ] && continue
+            grep -q '^draft: *true' "$f" && continue
+            [ -f "public/posts/$slug/index.html" ] && continue
+            value=$(sed -n 's/^date: *//p' "$f" | head -n 1 | tr -d "\"'")
+            if [ "$(date -d "$value" +%s)" -le "$now" ]; then
+              echo "Due: $slug ($value)"
+              due=true
+            fi
+          done
+          [ "$due" = true ] || echo "Nothing to publish"
+          echo "due=$due" >> "$GITHUB_OUTPUT"
 
       - name: Build with Hugo
         if: steps.due.outputs.due == 'true'
