@@ -5,7 +5,7 @@ description: "Why I built the Dominium design system, what it contains (black an
 draft: false
 ---
 
-I build small apps for myself, and for years each of them looked a little different. Different greys, different spacing, different ideas about what a button should look like. I fixed that. The **Dominium design system** is now set up and public: [github.com/nthnbch/dominium_design-system](https://github.com/nthnbch/dominium_design-system). The code is MIT, the fonts are under the SIL Open Font License.
+I build small apps for myself, and for months each of them looked a little different. Different greys, different spacing, different ideas about what a button should look like. I fixed that. The **Dominium design system** is now set up and public: [github.com/nthnbch/dominium_design-system](https://github.com/nthnbch/dominium_design-system). The code is MIT, the fonts are under the SIL Open Font License.
 
 ## Why I did it
 
