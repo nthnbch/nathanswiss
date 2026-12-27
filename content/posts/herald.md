@@ -7,7 +7,7 @@ draft: false
 
 **TL;DR**: Discovering your family’s coat of arms is more than a fun curiosity, especially in Vaud, Switzerland. The Cantonal Archives hold heraldic treasures that can reconnect you with centuries of identity, history, and belonging.
 
-# When Ancient Symbols Became Personal: My Family's Heraldry Journey
+## When Ancient Symbols Became Personal: My Family's Heraldry Journey
 
 A few years ago, if someone had told me I'd have my family's coat of arms tattooed on my body, I probably would have laughed. Yet here I am today, proudly wearing these ancient symbols that represent centuries of family history.
 

@@ -74,6 +74,57 @@ Creator and manager of [QoQa Beta](https://www.qoqa.ch/fr/posts/5369), a communi
 
 ---
 
+# Can a Blind Person Use This Site?
+
+URL: https://nathan.swiss/posts/can-a-blind-person-use-this-site/
+Published: 2026-12-27
+Description: I asked a simple question about my own website and the answer was: mostly, except on a phone. What an accessibility check found, what I fixed in the Fraktur theme, and what automated tools do not tell you.
+
+I test software for a living, and this site is about as simple as a website gets: black text, white background, a menu with four links. So I assumed it was accessible. Then I asked the question properly: can a blind person navigate all of it, on their own?
+
+The answer was "mostly", which in QA means no.
+
+## What was checked
+
+I did this with an AI coding assistant, the same way I described in my article on [QA in the age of AI](/posts/qa-in-the-age-of-ai/). It ran [axe-core](https://github.com/dequelabs/axe-core), an open-source accessibility checker, on all 25 pages of the site, in light mode, dark mode and at phone size. Then it went through the blog page in a real browser using only the keyboard.
+
+The basics were fine. The language was declared, links and buttons had names, and on a computer you could move through the page with the Tab key and see where you were.
+
+## The menu that opened behind your back
+
+The worst problem was on mobile, and the automated checker did not report it.
+
+When you opened the menu, it covered the screen, and visually everything was perfect. But the focus stayed on the button, and the next element was not "Home". It was the first article, hidden behind the menu. With a keyboard or a screen reader, you opened a menu and landed somewhere else. You had to go backwards to find the links.
+
+The button did not say whether the menu was open or closed either, the Escape key did nothing, and the button had no visible focus, because one line of CSS had removed it.
+
+Now, opening the menu takes you to its first link. The page behind it cannot be reached until you close it, Escape closes it and brings you back to the button, and the button announces its state.
+
+## The smaller fixes
+
+- **A "Skip to content" link.** Press Tab once on any page and it appears. Without it, you go through the whole menu again on every page.
+- **Real landmarks.** The header, menu and footer were plain `div` elements. They now use `header`, `nav` and `footer`, so a screen reader can jump straight to them. The current page is announced too.
+- **Readable code blocks.** In dark mode, some of the code was black on almost black. In [one article](/posts/arc-to-zen-export/), the brackets in a command were simply invisible. That one was a bug for everybody.
+- **Cleaner headings.** Two old articles had a messy heading structure, which matters when you navigate from title to title.
+
+## The design did not move
+
+Accessibility has a reputation for making things ugly, but here you would struggle to find the difference. Most pages look identical before and after. What changed on screen is the code colors, the headings of those two articles, and an outline when you use the keyboard.
+
+The [Dominium design system](/posts/dominium-design-system/) did not need any change. Its greys were already chosen to have enough contrast. The code blocks were the one place that ignored them and used hard-coded colors instead, and that is exactly where the contrast failed.
+
+The fixes are in [v1.6.0 of the Hugo Fraktur theme](https://github.com/nthnbch/hugo-fraktur-theme/releases/tag/v1.6.0), so anyone using the theme can have them too.
+
+## What a green report does not prove
+
+The checker now finds zero issues. I am happy about that, but I would not accept it as proof from anyone else, so I will not offer it as proof here. Before the fixes, the same tool had nothing to say about a mobile menu that sent people to the wrong place.
+
+These changes have not been tested with a real screen reader yet, or by someone who uses one every day. That is the test that counts. If that is you and something on this site gets in your way, please tell me on [LinkedIn](https://www.linkedin.com/in/nathanbuache/). I will treat it as a bug, because it is one.
+
+If you have a website, try this: put your mouse away, press Tab, and try to reach your own content. It takes two minutes, and you may be surprised.
+
+---
+
 # DJ Mehdi: Made in France, the Documentary I Watched Twice
 
 URL: https://nathan.swiss/posts/dj-mehdi-made-in-france/
@@ -642,27 +693,27 @@ URL: https://nathan.swiss/posts/fraktur/
 Published: 2025-10-02
 Description: A short history of the Fraktur typeface
 
-### Fraktur: The Typeface That Refuses to Be Forgotten ###
+## Fraktur: The Typeface That Refuses to Be Forgotten
 
 If there’s a font that instantly sparks a reaction, it’s <span class="fraktur-word">Fraktur</span>. Bold, sharp, ornate, and unapologetically dramatic, it has been both celebrated and misunderstood. Too often people reduce it to a dark historical chapter, forgetting that Fraktur is far older, richer, and more deeply rooted in European culture than any 20th-century appropriation.
 
-### A Short History of Fraktur ###
+## A Short History of Fraktur
 
 Fraktur emerged in the early 16th century in Germany, during the reign of Emperor Maximilian I. It quickly became the dominant script for books, official documents, and cultural works across the German-speaking world. For centuries, Goethe, Luther, and countless publishers used Fraktur. To call it "Nazi" is simply inaccurate: it's a typeface that predates modern ideologies by hundreds of years.
 
 Ironically, the Nazi regime itself eventually **banned Fraktur in 1941**, labeling it “Jewish letters.” So the very people who are often wrongly associated with it actually rejected it. If anything, this underlines how misplaced the stigma truly is.
 
-### Why the Name "Fraktur"? ###
+## Why the Name "Fraktur"?
 
 The name *Fraktur* comes from the German word for “fracture” or “broken.” Unlike the smooth, rounded forms of Antiqua (the ancestor of our modern Roman fonts), Fraktur is built on broken strokes and sharp angles. Its visual identity lies in those abrupt cuts and fractured lines, which give it both its name and its unmistakable personality. In other words: it looks “broken,” but in a deliberate, ornamental way that was celebrated for its strength and dignity.
 
-### What Fraktur Represents ###
+## What Fraktur Represents
 
 Fraktur embodies the Germanic visual tradition: heavy strokes, ornamental flourishes, and an undeniable presence on the page. It’s not subtle. It doesn’t whisper. It commands attention. That’s why it has remained iconic long after it ceased being the everyday writing script.
 
 In many ways, Fraktur represents identity and continuity. It is tied to Central European history, to Bibles, poetry, and early newspapers. It was once the typography of knowledge and authority.
 
-### Where You’ll See It Today ###
+## Where You’ll See It Today
 
 You’ll still encounter Fraktur in unexpected places:  
 - On beer labels and metal band logos.  
@@ -672,13 +723,13 @@ You’ll still encounter Fraktur in unexpected places:
 
 Its survival in modern culture shows its resilience. Designers keep coming back to it whenever they want something that feels imposing yet elegant, historic yet timeless.
 
-### Why I Appreciate It ###
+## Why I Appreciate It
 
 Personally, I love Fraktur because of its **visual shock factor**. Compared to the hyper-minimalist fonts that dominate today’s design trends, Fraktur feels like the exact opposite. Where Helvetica whispers, Fraktur declares. Where sleek sans-serifs fade into the background, Fraktur burns itself into memory.
 
 For me, it strikes a balance between elegance and raw force. Yes, it’s ornate, but never flimsy. Yes, it’s historical, but never irrelevant. It proves that a typeface can carry cultural weight and still feel fresh in the right context.
 
-### Rethinking Fraktur Today ###
+## Rethinking Fraktur Today
 
 Design is often about cycles. Right now, minimalism rules the mainstream, but tastes change. As we look back, Fraktur invites us to reconsider what “presence” means in typography. Not every font has to be polite. Sometimes it’s good to let the letters shout.
 
@@ -690,7 +741,7 @@ And honestly? Sometimes a little **boldness**, a little gothic flair, is exactly
 
 ---
 
-### Sources and Further Reading
+## Sources and Further Reading
 - [Lenkerhof: The Good Things Are So Close](https://travelita-blog.com/lenkerhof-the-good-things-are-so-close)  
 - [The Rise and Fall and Return of the Fraktur Font - The New Yorker](https://www.newyorker.com/culture/culture-desk/the-rise-and-fall-and-return-of-the-fraktur-font)  
 - [History of Fraktur - Walden Font](https://www.waldenfont.com/HistoryofFraktur.asp)  
@@ -922,7 +973,7 @@ Description: A personal journey of discovery through family heraldry, from ancie
 
 **TL;DR**: Discovering your family’s coat of arms is more than a fun curiosity, especially in Vaud, Switzerland. The Cantonal Archives hold heraldic treasures that can reconnect you with centuries of identity, history, and belonging.
 
-# When Ancient Symbols Became Personal: My Family's Heraldry Journey
+## When Ancient Symbols Became Personal: My Family's Heraldry Journey
 
 A few years ago, if someone had told me I'd have my family's coat of arms tattooed on my body, I probably would have laughed. Yet here I am today, proudly wearing these ancient symbols that represent centuries of family history.
 

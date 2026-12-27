@@ -13,6 +13,7 @@ Personal website of Nathan Buache, Senior Test Manager and QA specialist based i
 
 ## Blog
 
+- [Can a Blind Person Use This Site?](https://nathan.swiss/posts/can-a-blind-person-use-this-site/) (2026-12-27): I asked a simple question about my own website and the answer was: mostly, except on a phone. What an accessibility check found, what I fixed in the Fraktur theme, and what automated tools do not tell you.
 - [DJ Mehdi: Made in France, the Documentary I Watched Twice](https://nathan.swiss/posts/dj-mehdi-made-in-france/) (2026-12-12): Arte's six-part series on DJ Mehdi, directed by his childhood friend Thibaut de Longeville, released for the anniversary of his death. I watched it a second time, and it is even better: intimate, beautifully made, and honest.
 - [QA and test automation in the age of AI](https://nathan.swiss/posts/qa-in-the-age-of-ai/) (2026-12-07): AI is everywhere and the QA and test automation jobs have already changed. A practical guide to keeping up: better acceptance criteria, better test documentation, faster Playwright, easier migrations, and automation during the sprint instead of after release.
 - [Dominium Design System: One Visual Language for All My Apps](https://nathan.swiss/posts/dominium-design-system/) (2026-12-02): Why I built the Dominium design system, what it contains (black and white, golden ratio, blackletter title) and where it is used, from my personal apps to this very site.
