@@ -34,6 +34,13 @@ One visual language for all my apps: black and white, a blackletter title, Inter
 
 ---
 
+## Clockinium
+A macOS screen saver where time falls apart. When a minute is over, its number crumbles and falls off the screen, and the next one is stamped in its place, hard enough to crack. Set in [DominiumFraktur](/posts/dominiumfraktur/).
+
+*GitHub:* [nthnbch/clockinium](https://github.com/nthnbch/clockinium)
+
+---
+
 ## Recordium
 A minimal, private Android audio recorder. No internet, no accounts, no tracking. Records audio and saves it locally on device.
 

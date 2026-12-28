@@ -1,7 +1,7 @@
 ---
 title: 'sideprojects.'
 url: "/projects/"
-description: "Open-source side projects by Nathan Buache: the Hugo Fraktur theme, the Dominium design system, the Recordium Android audio recorder, Closium, Quote of the Day and dotlife."
+description: "Open-source side projects by Nathan Buache: the Hugo Fraktur theme, the Dominium design system, the Clockinium screen saver, the Recordium Android audio recorder, Closium, Quote of the Day and dotlife."
 ---
 
 
@@ -16,6 +16,13 @@ A clean, minimalist Hugo theme with Fraktur titles and Inter text, built on the 
 One visual language for all my apps: black and white, a blackletter title, Inter text, golden-ratio spacing and automatic dark mode. Powers this site, Kalendium, Recordium and Closium. MIT licensed.
 
 *GitHub:* [nthnbch/dominium_design-system](https://github.com/nthnbch/dominium_design-system)
+
+---
+
+## Clockinium
+A macOS screen saver where time falls apart. When a minute is over, its number crumbles and falls off the screen, and the next one is stamped in its place, hard enough to crack. Set in [DominiumFraktur](/posts/dominiumfraktur/).
+
+*GitHub:* [nthnbch/clockinium](https://github.com/nthnbch/clockinium)
 
 ---
 
