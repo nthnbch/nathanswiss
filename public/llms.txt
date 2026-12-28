@@ -7,7 +7,7 @@ Personal website of Nathan Buache, Senior Test Manager and QA specialist based i
 ## About
 
 - [About Nathan Buache](https://nathan.swiss/info/): Nathan Buache is a Test Manager based in Lausanne with over a decade of QA experience. Learn about his professional journey and approach to quality assurance.
-- [Side projects](https://nathan.swiss/projects/): Open-source side projects by Nathan Buache: the Hugo Fraktur theme, the Dominium design system, the FossRec Android audio recorder, Zenlink, FFTabClose, Quote of the Day and dotlife.
+- [Side projects](https://nathan.swiss/projects/): Open-source side projects by Nathan Buache: the Hugo Fraktur theme, the Dominium design system, the Recordium Android audio recorder, Zenlink, Closium, Quote of the Day and dotlife.
 - [GitHub](https://github.com/nthnbch): open-source projects
 - [LinkedIn](https://www.linkedin.com/in/nathanbuache/): professional profile
 
@@ -18,9 +18,9 @@ Personal website of Nathan Buache, Senior Test Manager and QA specialist based i
 - [DJ Mehdi: Made in France, the Documentary I Watched Twice](https://nathan.swiss/posts/dj-mehdi-made-in-france/) (2026-12-12): Arte's six-part series on DJ Mehdi, directed by his childhood friend Thibaut de Longeville, released for the anniversary of his death. I watched it a second time, and it is even better: intimate, beautifully made, and honest.
 - [QA and test automation in the age of AI](https://nathan.swiss/posts/qa-in-the-age-of-ai/) (2026-12-07): AI is everywhere and the QA and test automation jobs have already changed. A practical guide to keeping up: better acceptance criteria, better test documentation, faster Playwright, easier migrations, and automation during the sprint instead of after release.
 - [Dominium Design System: One Visual Language for All My Apps](https://nathan.swiss/posts/dominium-design-system/) (2026-12-02): Why I built the Dominium design system, what it contains (black and white, golden ratio, blackletter title) and where it is used, from my personal apps to this very site.
-- [FossRec 3.2: Lock, Split, Widgets and Still No Internet](https://nathan.swiss/posts/fossrec-3-2/) (2026-11-03): FossRec 3.2 adds an optional fingerprint lock, automatic splitting of long recordings, home-screen widgets, theme and language choice, and metadata scrubbing.
+- [Recordium 3.2: Lock, Split, Widgets and Still No Internet](https://nathan.swiss/posts/fossrec-3-2/) (2026-11-03): Recordium 3.2 adds an optional fingerprint lock, automatic splitting of long recordings, home-screen widgets, theme and language choice, and metadata scrubbing.
 - [FIFA World Cup: The Show Must Go On](https://nathan.swiss/posts/fwc/) (2026-07-09): A personal take on how the FIFA World Cup slowly became less about football and more about money, politics and spectacle.
-- [FossRec: A New Little Project](https://nathan.swiss/posts/fossrec/) (2026-04-30): A minimal, private Android audio recorder that minds its own business.
+- [Recordium: A New Little Project](https://nathan.swiss/posts/fossrec/) (2026-04-30): A minimal, private Android audio recorder that minds its own business.
 - [How to Export Your Tabs from Arc Browser and Import Them into Zen Browser (Step-by-Step Guide)](https://nathan.swiss/posts/arc-to-zen-export/) (2026-02-12): The complete guide to transfer your tabs, bookmarks, and data from Arc Browser to Zen Browser using arc-export. Move from Arc to Zen in minutes.
 - [Fraktur: Beyond Misconceptions, Into Elegance](https://nathan.swiss/posts/fraktur/) (2025-10-02): A short history of the Fraktur typeface
 - [New Design, New Font, I Did It Again](https://nathan.swiss/posts/new-design/) (2025-10-02): Complete redesign of nathan.swiss with Fraktur typography, Material Design 3, and a brand new Hugo theme now available for everyone.

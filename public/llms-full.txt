@@ -28,16 +28,16 @@ A clean, minimalist Hugo theme with Fraktur titles and Inter text, built on the 
 ---
 
 ## Dominium Design System
-One visual language for all my apps: black and white, a blackletter title, Inter text, golden-ratio spacing and automatic dark mode. Powers this site, Kalendar, FossRec and FFTabClose. MIT licensed.
+One visual language for all my apps: black and white, a blackletter title, Inter text, golden-ratio spacing and automatic dark mode. Powers this site, Kalendium, Recordium and Closium. MIT licensed.
 
 *GitHub:* [nthnbch/dominium_design-system](https://github.com/nthnbch/dominium_design-system)
 
 ---
 
-## FossRec
+## Recordium
 A minimal, private Android audio recorder. No internet, no accounts, no tracking. Records audio and saves it locally on device.
 
-*GitHub:* [nthnbch/FossRec](https://github.com/nthnbch/FossRec)
+*GitHub:* [nthnbch/Recordium](https://github.com/nthnbch/Recordium)
 
 ---
 
@@ -62,10 +62,10 @@ A macOS app to help keep URLs less tracked by removing tracking parameters and c
 
 ---
 
-## FFTabClose
+## Closium
 Firefox extension that automatically closes tabs based on custom rules. Helps maintain a clean and organized browsing experience.
 
-*GitHub:* [nthnbch/FFTabClose](https://github.com/nthnbch/FFTabClose)
+*GitHub:* [nthnbch/Closium](https://github.com/nthnbch/Closium)
 
 ---
 
@@ -345,6 +345,8 @@ URL: https://nathan.swiss/posts/dominium-design-system/
 Published: 2026-12-02
 Description: Why I built the Dominium design system, what it contains (black and white, golden ratio, blackletter title) and where it is used, from my personal apps to this very site.
 
+*Update, December 2026: three apps have new names. FossRec is now Recordium, Kalendar is Kalendium and FFTabClose is Closium.*
+
 I build small apps for myself, and for months each of them looked a little different. Different greys, different spacing, different ideas about what a button should look like. I fixed that. The **Dominium design system** is now set up and public: [github.com/nthnbch/dominium_design-system](https://github.com/nthnbch/dominium_design-system). The code is MIT, the fonts are under the SIL Open Font License.
 
 ## Why I did it
@@ -356,9 +358,9 @@ As a QA person, I also like the discipline. A design system is a set of rules yo
 ## Where it is used
 
 - **Dominium**, my personal "ERP", a personal operating system for my life.
-- **[Kalendar](https://github.com/nthnbch/kalendar)**, my calendar app.
-- **[FossRec](https://github.com/nthnbch/FossRec)**, my recorder app.
-- **[FFTabClose](https://github.com/nthnbch/FFTabClose)**, my Firefox extension that closes idle tabs like Arc Browser. Its popup was just redone with the system (v5.5): black and white, a blackletter title, Inter text, golden-ratio spacing and automatic dark mode, with the fonts bundled so it still makes no network request.
+- **[Kalendium](https://github.com/nthnbch/kalendium)**, my calendar app.
+- **[Recordium](https://github.com/nthnbch/Recordium)**, my recorder app.
+- **[Closium](https://github.com/nthnbch/Closium)**, my Firefox extension that closes idle tabs like Arc Browser. Its popup was just redone with the system (v5.5): black and white, a blackletter title, Inter text, golden-ratio spacing and automatic dark mode, with the fonts bundled so it still makes no network request.
 - **The Hugo Fraktur theme**, which powers this very site. It was just released as [v1.3.0](https://github.com/nthnbch/hugo-fraktur-theme) following the design system, so what you are reading right now is wearing it.
 
 ## What it is
@@ -369,7 +371,7 @@ The one-sentence version from the README: pure black and white, proportions from
 
 The palette is a grey ramp from white to black with zero hue. No brand blue, no accent color. Light mode uses a background of `#FAFAFA` and text of `#0D0D0D`. Dark mode uses `#0A0A0A` and `#F5F5F5`. Primary buttons simply invert.
 
-There is one exception: red (`#EF4444`), reserved for danger, destructive actions and "recording" states. Because it is the only color, it means something every time it appears. In a recorder app like FossRec, that is exactly what you want.
+There is one exception: red (`#EF4444`), reserved for danger, destructive actions and "recording" states. Because it is the only color, it means something every time it appears. In a recorder app like Recordium, that is exactly what you want.
 
 ### The golden ratio
 
@@ -418,21 +420,23 @@ If you want to try it, open `preview/index.html` in the repository to see the pa
 
 ---
 
-Repos: [FossRec](https://github.com/nthnbch/FossRec) · [Kalendar](https://github.com/nthnbch/kalendar) · [FFTabClose](https://github.com/nthnbch/FFTabClose) · [hugo-fraktur-theme](https://github.com/nthnbch/hugo-fraktur-theme)
+Repos: [Recordium](https://github.com/nthnbch/Recordium) · [Kalendium](https://github.com/nthnbch/kalendium) · [Closium](https://github.com/nthnbch/Closium) · [hugo-fraktur-theme](https://github.com/nthnbch/hugo-fraktur-theme)
 
 ---
 
-# FossRec 3.2: Lock, Split, Widgets and Still No Internet
+# Recordium 3.2: Lock, Split, Widgets and Still No Internet
 
 URL: https://nathan.swiss/posts/fossrec-3-2/
 Published: 2026-11-03
-Description: FossRec 3.2 adds an optional fingerprint lock, automatic splitting of long recordings, home-screen widgets, theme and language choice, and metadata scrubbing.
+Description: Recordium 3.2 adds an optional fingerprint lock, automatic splitting of long recordings, home-screen widgets, theme and language choice, and metadata scrubbing.
 
-A few months ago I introduced [FossRec](/posts/fossrec/), my minimal Android audio recorder that minds its own business. Version 3.2 is out, and it's the biggest update so far. The rule stayed the same: **no internet permission, no account, no cloud, no tracking.** Everything below happens on your phone and nowhere else.
+*Update, December 2026: this app was called FossRec when the article was published. It is now Recordium.*
+
+A few months ago I introduced [Recordium](/posts/fossrec/), my minimal Android audio recorder that minds its own business. Version 3.2 is out, and it's the biggest update so far. The rule stayed the same: **no internet permission, no account, no cloud, no tracking.** Everything below happens on your phone and nowhere else.
 
 ## Split Long Recordings Automatically
 
-Some speech-to-text tools reject files above 100 MB, or just work better on shorter ones. In **Settings → Recording**, FossRec can now cut a recording into several files *without ever stopping it*.
+Some speech-to-text tools reject files above 100 MB, or just work better on shorter ones. In **Settings → Recording**, Recordium can now cut a recording into several files *without ever stopping it*.
 
 - Split by **file size**: 25, 50, **100**, 200 or 500 MB
 - Split by **duration**: 5, 10, **15**, 30 or 60 minutes
@@ -444,7 +448,7 @@ For reference, at the default bitrate 100 MB is about 69 minutes of audio.
 
 ## Optional Fingerprint Lock
 
-Turn it on in **Settings → Security & privacy** and FossRec asks for your fingerprint, face unlock or screen lock every time you open it, and locks again whenever you leave. Turning it *off* also requires your fingerprint, so nobody can quietly remove it while you're getting coffee.
+Turn it on in **Settings → Security & privacy** and Recordium asks for your fingerprint, face unlock or screen lock every time you open it, and locks again whenever you leave. Turning it *off* also requires your fingerprint, so nobody can quietly remove it while you're getting coffee.
 
 One caveat, stated plainly because it matters: the lock protects the **app screen**, not the files. They are not encrypted. Someone who can unlock your phone and plug it into a computer can still reach them.
 
@@ -452,8 +456,8 @@ One caveat, stated plainly because it matters: the lock protects the **app scree
 
 Two home-screen widgets, because starting a recording should take one tap, not four:
 
-- **FossRec · Mini** (1×1): a single start/stop button with a tiny timer
-- **FossRec · Large** (4×2): big timer, status, **pause/resume** and start/stop
+- **Recordium · Mini** (1×1): a single start/stop button with a tiny timer
+- **Recordium · Large** (4×2): big timer, status, **pause/resume** and start/stop
 
 If the microphone permission is missing, the button opens the app so you can grant it. And if the lock is enabled, starting from a widget does not unlock anything.
 
@@ -463,7 +467,7 @@ Pick **Auto**, **Light** or **Dark** in **Settings → Appearance**. Auto follow
 
 ## No Metadata Left Behind
 
-Android's recorder quietly embeds a creation date and the Android version inside M4A files. FossRec now **erases both** as soon as a recording is saved, without touching the audio. It never asks for location access and never writes GPS data. What remains is the file name (which contains the date and time) and the file's modification date, so rename a file before sharing it if that matters to you.
+Android's recorder quietly embeds a creation date and the Android version inside M4A files. Recordium now **erases both** as soon as a recording is saved, without touching the audio. It never asks for location access and never writes GPS data. What remains is the file name (which contains the date and time) and the file's modification date, so rename a file before sharing it if that matters to you.
 
 ## Smaller Things
 
@@ -476,7 +480,7 @@ Android's recorder quietly embeds a creation date and the Android version inside
 
 Pixel 7 Pro. If it works on yours, great. If not, it works on mine.
 
-Source, screenshots and releases: [github.com/nthnbch/FossRec](https://github.com/nthnbch/FossRec)
+Source, screenshots and releases: [github.com/nthnbch/Recordium](https://github.com/nthnbch/Recordium)
 
 ---
 
@@ -588,19 +592,21 @@ The beautiful game deserved better than becoming another carefully packaged glob
 
 ---
 
-# FossRec: A New Little Project
+# Recordium: A New Little Project
 
 URL: https://nathan.swiss/posts/fossrec/
 Published: 2026-04-30
 Description: A minimal, private Android audio recorder that minds its own business.
 
+*Update, December 2026: this app was called FossRec when the article was published. It is now Recordium.*
+
 A new repo just landed on my GitHub. It records audio, and I built it because the existing options were either bloated, suspicious, or both.
 
-## FossRec: An Audio Recorder That Minds Its Own Business
+## Recordium: An Audio Recorder That Minds Its Own Business
 
 Every audio recorder on the Play Store seems to think it needs internet access, an account, and probably your firstborn's biometric data. I tried a dozen of them. They all had at least one fatal flaw: unnecessary permissions, silent uploads, mandatory accounts, or hidden telemetry. So I did what any reasonable person would do: I wrote my own.
 
-**FossRec** is a minimal, private Android audio recorder. It does exactly one thing: record audio from the microphone and save it locally on the device.
+**Recordium** is a minimal, private Android audio recorder. It does exactly one thing: record audio from the microphone and save it locally on the device.
 
 That's it. No internet permission. No account. No cloud. No tracking. No "we value your privacy" banner hiding a 33-page data policy.
 
@@ -612,9 +618,9 @@ That's it. No internet permission. No account. No cloud. No tracking. No "we val
 
 Tested on Pixel 7 Pro only. If it works on your phone, congratulations. If it doesn't, well, it works on mine.
 
-The source code is intentionally minimal. There's nothing clever going on under the hood, and that's the entire point. The most interesting thing about FossRec is everything it *doesn't* do.
+The source code is intentionally minimal. There's nothing clever going on under the hood, and that's the entire point. The most interesting thing about Recordium is everything it *doesn't* do.
 
-Check it out: [github.com/nthnbch/FossRec](https://github.com/nthnbch/FossRec)
+Check it out: [github.com/nthnbch/Recordium](https://github.com/nthnbch/Recordium)
 
 ## Why Open Source?
 

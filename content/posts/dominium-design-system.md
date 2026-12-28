@@ -5,6 +5,8 @@ description: "Why I built the Dominium design system, what it contains (black an
 draft: false
 ---
 
+*Update, December 2026: three apps have new names. FossRec is now Recordium, Kalendar is Kalendium and FFTabClose is Closium.*
+
 I build small apps for myself, and for months each of them looked a little different. Different greys, different spacing, different ideas about what a button should look like. I fixed that. The **Dominium design system** is now set up and public: [github.com/nthnbch/dominium_design-system](https://github.com/nthnbch/dominium_design-system). The code is MIT, the fonts are under the SIL Open Font License.
 
 ## Why I did it
@@ -16,9 +18,9 @@ As a QA person, I also like the discipline. A design system is a set of rules yo
 ## Where it is used
 
 - **Dominium**, my personal "ERP", a personal operating system for my life.
-- **[Kalendar](https://github.com/nthnbch/kalendar)**, my calendar app.
-- **[FossRec](https://github.com/nthnbch/FossRec)**, my recorder app.
-- **[FFTabClose](https://github.com/nthnbch/FFTabClose)**, my Firefox extension that closes idle tabs like Arc Browser. Its popup was just redone with the system (v5.5): black and white, a blackletter title, Inter text, golden-ratio spacing and automatic dark mode, with the fonts bundled so it still makes no network request.
+- **[Kalendium](https://github.com/nthnbch/kalendium)**, my calendar app.
+- **[Recordium](https://github.com/nthnbch/Recordium)**, my recorder app.
+- **[Closium](https://github.com/nthnbch/Closium)**, my Firefox extension that closes idle tabs like Arc Browser. Its popup was just redone with the system (v5.5): black and white, a blackletter title, Inter text, golden-ratio spacing and automatic dark mode, with the fonts bundled so it still makes no network request.
 - **The Hugo Fraktur theme**, which powers this very site. It was just released as [v1.3.0](https://github.com/nthnbch/hugo-fraktur-theme) following the design system, so what you are reading right now is wearing it.
 
 ## What it is
@@ -29,7 +31,7 @@ The one-sentence version from the README: pure black and white, proportions from
 
 The palette is a grey ramp from white to black with zero hue. No brand blue, no accent color. Light mode uses a background of `#FAFAFA` and text of `#0D0D0D`. Dark mode uses `#0A0A0A` and `#F5F5F5`. Primary buttons simply invert.
 
-There is one exception: red (`#EF4444`), reserved for danger, destructive actions and "recording" states. Because it is the only color, it means something every time it appears. In a recorder app like FossRec, that is exactly what you want.
+There is one exception: red (`#EF4444`), reserved for danger, destructive actions and "recording" states. Because it is the only color, it means something every time it appears. In a recorder app like Recordium, that is exactly what you want.
 
 ### The golden ratio
 
@@ -78,4 +80,4 @@ If you want to try it, open `preview/index.html` in the repository to see the pa
 
 ---
 
-Repos: [FossRec](https://github.com/nthnbch/FossRec) · [Kalendar](https://github.com/nthnbch/kalendar) · [FFTabClose](https://github.com/nthnbch/FFTabClose) · [hugo-fraktur-theme](https://github.com/nthnbch/hugo-fraktur-theme)
+Repos: [Recordium](https://github.com/nthnbch/Recordium) · [Kalendium](https://github.com/nthnbch/kalendium) · [Closium](https://github.com/nthnbch/Closium) · [hugo-fraktur-theme](https://github.com/nthnbch/hugo-fraktur-theme)

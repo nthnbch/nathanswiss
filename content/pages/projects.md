@@ -1,7 +1,7 @@
 ---
 title: 'sideprojects.'
 url: "/projects/"
-description: "Open-source side projects by Nathan Buache: the Hugo Fraktur theme, the Dominium design system, the FossRec Android audio recorder, Zenlink, FFTabClose, Quote of the Day and dotlife."
+description: "Open-source side projects by Nathan Buache: the Hugo Fraktur theme, the Dominium design system, the Recordium Android audio recorder, Zenlink, Closium, Quote of the Day and dotlife."
 ---
 
 
@@ -13,16 +13,16 @@ A clean, minimalist Hugo theme with Fraktur titles and Inter text, built on the 
 ---
 
 ## Dominium Design System
-One visual language for all my apps: black and white, a blackletter title, Inter text, golden-ratio spacing and automatic dark mode. Powers this site, Kalendar, FossRec and FFTabClose. MIT licensed.
+One visual language for all my apps: black and white, a blackletter title, Inter text, golden-ratio spacing and automatic dark mode. Powers this site, Kalendium, Recordium and Closium. MIT licensed.
 
 *GitHub:* [nthnbch/dominium_design-system](https://github.com/nthnbch/dominium_design-system)
 
 ---
 
-## FossRec
+## Recordium
 A minimal, private Android audio recorder. No internet, no accounts, no tracking. Records audio and saves it locally on device.
 
-*GitHub:* [nthnbch/FossRec](https://github.com/nthnbch/FossRec)
+*GitHub:* [nthnbch/Recordium](https://github.com/nthnbch/Recordium)
 
 ---
 
@@ -47,10 +47,10 @@ A macOS app to help keep URLs less tracked by removing tracking parameters and c
 
 ---
 
-## FFTabClose
+## Closium
 Firefox extension that automatically closes tabs based on custom rules. Helps maintain a clean and organized browsing experience.
 
-*GitHub:* [nthnbch/FFTabClose](https://github.com/nthnbch/FFTabClose)
+*GitHub:* [nthnbch/Closium](https://github.com/nthnbch/Closium)
 
 ---
 
