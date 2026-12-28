@@ -1,7 +1,7 @@
 ---
 title: 'sideprojects.'
 url: "/projects/"
-description: "Open-source side projects by Nathan Buache: the Hugo Fraktur theme, the Dominium design system, the Recordium Android audio recorder, Zenlink, Closium, Quote of the Day and dotlife."
+description: "Open-source side projects by Nathan Buache: the Hugo Fraktur theme, the Dominium design system, the Recordium Android audio recorder, Linkium, Closium, Quote of the Day and dotlife."
 ---
 
 
@@ -40,10 +40,10 @@ A visual representation of your life as a progression bar. A memento mori remind
 
 ---
 
-## Zenlink
+## Linkium
 A macOS app to help keep URLs less tracked by removing tracking parameters and cleaning links before sharing.
 
-*GitHub:* [nthnbch/zenlink](https://github.com/nthnbch/zenlink)
+*GitHub:* [nthnbch/linkium](https://github.com/nthnbch/linkium)
 
 ---
 

@@ -7,7 +7,7 @@ Personal website of Nathan Buache, Senior Test Manager and QA specialist based i
 ## About
 
 - [About Nathan Buache](https://nathan.swiss/info/): Nathan Buache is a Test Manager based in Lausanne with over a decade of QA experience. Learn about his professional journey and approach to quality assurance.
-- [Side projects](https://nathan.swiss/projects/): Open-source side projects by Nathan Buache: the Hugo Fraktur theme, the Dominium design system, the Recordium Android audio recorder, Zenlink, Closium, Quote of the Day and dotlife.
+- [Side projects](https://nathan.swiss/projects/): Open-source side projects by Nathan Buache: the Hugo Fraktur theme, the Dominium design system, the Recordium Android audio recorder, Linkium, Closium, Quote of the Day and dotlife.
 - [GitHub](https://github.com/nthnbch): open-source projects
 - [LinkedIn](https://www.linkedin.com/in/nathanbuache/): professional profile
 

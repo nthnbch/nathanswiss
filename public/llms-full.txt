@@ -55,10 +55,10 @@ A visual representation of your life as a progression bar. A memento mori remind
 
 ---
 
-## Zenlink
+## Linkium
 A macOS app to help keep URLs less tracked by removing tracking parameters and cleaning links before sharing.
 
-*GitHub:* [nthnbch/zenlink](https://github.com/nthnbch/zenlink)
+*GitHub:* [nthnbch/linkium](https://github.com/nthnbch/linkium)
 
 ---
 
