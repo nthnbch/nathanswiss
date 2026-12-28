@@ -2,7 +2,7 @@
 title: "Fraktur, Broken for Real"
 date: 2026-12-28T20:00:00+01:00
 description: "Why I made my own version of a blackletter typeface, where its name comes from, and why its letters are falling apart."
-draft: true
+draft: false
 tldr: DominiumFraktur is UnifrakturCook with letters that crumble at the bottom. It is free, open source, and it writes the titles of this site and of all my apps.
 ---
 

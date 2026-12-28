@@ -13,6 +13,7 @@ Personal website of Nathan Buache, Senior Test Manager and QA specialist based i
 
 ## Blog
 
+- [Fraktur, Broken for Real](https://nathan.swiss/posts/dominiumfraktur/) (2026-12-28): Why I made my own version of a blackletter typeface, where its name comes from, and why its letters are falling apart.
 - [Furnishing a Home When Design Is Not Your Gift](https://nathan.swiss/posts/furnishing-without-the-gift/) (2026-12-28): Choosing furniture, colors and layout when you have no natural talent for it. How to look for inspiration without copying Pinterest or Instagram, which kind of YouTube channels actually help, and how to avoid turning your home into a dead operating room.
 - [Can a Blind Person Use This Site?](https://nathan.swiss/posts/can-a-blind-person-use-this-site/) (2026-12-27): I asked a simple question about my own website and the answer was: mostly, except on a phone. What an accessibility check found, what I fixed in the Fraktur theme, and what automated tools do not tell you.
 - [DJ Mehdi: Made in France, the Documentary I Watched Twice](https://nathan.swiss/posts/dj-mehdi-made-in-france/) (2026-12-12): Arte's six-part series on DJ Mehdi, directed by his childhood friend Thibaut de Longeville, released for the anniversary of his death. I watched it a second time, and it is even better: intimate, beautifully made, and honest.
