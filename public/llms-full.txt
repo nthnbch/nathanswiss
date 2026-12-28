@@ -55,13 +55,6 @@ A visual representation of your life as a progression bar. A memento mori remind
 
 ---
 
-## Linkium
-A macOS app to help keep URLs less tracked by removing tracking parameters and cleaning links before sharing.
-
-*GitHub:* [nthnbch/linkium](https://github.com/nthnbch/linkium)
-
----
-
 ## Closium
 Firefox extension that automatically closes tabs based on custom rules. Helps maintain a clean and organized browsing experience.
 

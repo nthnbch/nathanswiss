@@ -1,7 +1,7 @@
 ---
 title: 'sideprojects.'
 url: "/projects/"
-description: "Open-source side projects by Nathan Buache: the Hugo Fraktur theme, the Dominium design system, the Recordium Android audio recorder, Linkium, Closium, Quote of the Day and dotlife."
+description: "Open-source side projects by Nathan Buache: the Hugo Fraktur theme, the Dominium design system, the Recordium Android audio recorder, Closium, Quote of the Day and dotlife."
 ---
 
 
@@ -37,13 +37,6 @@ A minimalist website delivering daily inspirational quotes. Simple, clean, and f
 A visual representation of your life as a progression bar. A memento mori reminder to make the most of every day.
  
 *Demo:* [dotlife.nathan.swiss](https://dotlife.nathan.swiss)
-
----
-
-## Linkium
-A macOS app to help keep URLs less tracked by removing tracking parameters and cleaning links before sharing.
-
-*GitHub:* [nthnbch/linkium](https://github.com/nthnbch/linkium)
 
 ---
 
