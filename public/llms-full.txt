@@ -65,6 +65,8 @@ A macOS app to help keep URLs less tracked by removing tracking parameters and c
 ## Closium
 Firefox extension that automatically closes tabs based on custom rules. Helps maintain a clean and organized browsing experience.
 
+*Firefox Add-ons:* [Closium](https://addons.mozilla.org/fr/firefox/addon/closium/)
+
 *GitHub:* [nthnbch/Closium](https://github.com/nthnbch/Closium)
 
 ---
